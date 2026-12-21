@@ -1,28 +1,25 @@
-# Kiana Karami — Personal Website
+# Kiana Karami — Personal Portfolio
 
-A responsive static portfolio for GitHub Pages.
-
-## Publish with GitHub Pages
-1. Keep the website files in the repository root.
-2. Open **Settings → Pages**.
-3. Choose **Deploy from a branch**.
-4. Select branch `main` and folder `/(root)`.
-5. Save and wait for the Pages workflow to finish.
-
-The project site URL is:
-`https://kianabuilds.github.io/Kiana-site/`
+A responsive, static portfolio for GitHub Pages.
 
 ## Files
-- `index.html` — homepage
-- `style.css` — shared styles
-- `main.js` — navigation and project filters
-- `*.html` — individual information and project pages
-- `favicon.svg` — browser icon
+- `index.html` — homepage and main portfolio sections
+- `style.css` — responsive design system
+- `main.js` — mobile navigation and current year
+- Individual HTML pages — project and profile details
+- `kiana-profile.webp` — profile image (copy the existing repository image into this folder)
 
-Keep the existing `kiana-profile.webp` file in the repository root. The homepage uses that filename and falls back to initials if the image is unavailable.
+## Publish on GitHub Pages
+1. Upload the contents of this folder to the **root** of `KianaBuilds/Kiana-site`.
+2. Replace files with matching names when GitHub asks.
+3. Keep the existing `kiana-profile.webp` file in the repository root.
+4. In Settings → Pages, use **Deploy from a branch**, branch `main`, folder `/ (root)`.
+5. Wait for the Pages deployment workflow to finish successfully.
 
-## Hosting notes
-- No build command is required.
-- All internal links and assets use root-relative paths suitable for this project subpath.
-- The contact section uses email and LinkedIn links; it does not depend on Netlify Forms.
-- Decap CMS is not required for this static website. The homepage no longer loads the CMS login screen.
+## Important
+- This is a static site; it does not require Cecil, Node, a build command, environment variables, Netlify, or a CMS.
+- The homepage is `index.html`. Do not replace it with a Decap CMS loader.
+- No API keys or passwords are required.
+- Contact links point to LinkedIn and GitHub. No non-functional contact form is presented.
+- Project descriptions are deliberately conservative and distinguish concepts, private development and prototypes.
+- Keep personal contact details private unless you intentionally want them public.
