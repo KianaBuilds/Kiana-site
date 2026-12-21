@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add your live sitemap URL after choosing and connecting a domain.

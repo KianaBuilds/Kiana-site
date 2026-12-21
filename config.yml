@@ -1,0 +1,25 @@
+# Before using the CMS, replace the repository below with your own public GitHub repo.
+backend:
+  name: github
+  repo: REPLACE_WITH_GITHUB_USERNAME/REPLACE_WITH_REPOSITORY
+  branch: main
+  base_url: REPLACE_WITH_OAUTH_BACKEND_URL
+  auth_endpoint: auth
+media_folder: "assets/images/uploads"
+public_folder: "/assets/images/uploads"
+site_url: "https://YOUR-DOMAIN.example"
+display_url: "https://YOUR-DOMAIN.example"
+collections:
+  - name: "journal"
+    label: "Journal articles"
+    folder: "journal"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime" }
+      - { label: "Category", name: "category", widget: "string" }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - { label: "Body", name: "body", widget: "markdown" }
